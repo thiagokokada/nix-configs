@@ -34,7 +34,7 @@ in
             ''
               #!${pkgs.runtimeShell}
               ${lib.concatStringsSep "\n" (
-                builtins.map (
+                map (
                   iface: # bash
                   ''
                     if [[ "$IFACE" == "${iface}" ]]; then

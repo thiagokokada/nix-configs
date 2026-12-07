@@ -30,7 +30,7 @@
                 "--time"
                 "--sessions"
                 "${lib.concatStringsSep ":" (
-                  builtins.map (path: "${desktops}/${path}") [
+                  map (path: "${desktops}/${path}") [
                     "share/xsessions"
                     "share/wayland-sessions"
                   ]

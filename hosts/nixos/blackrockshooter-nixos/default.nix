@@ -52,6 +52,7 @@
         enable = true;
         ratio.enable = true;
       };
+      tailscale.enable = true;
       ssh.enable = true;
     };
     system = {
